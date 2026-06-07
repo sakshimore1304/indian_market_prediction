@@ -17,7 +17,7 @@ import google.generativeai as genai
 from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
 from datetime import datetime, timedelta
 
-genai.configure(api_key="AIzaSyDK8PHROWHJCZbCpOgGoo8ks8N9YPGfbW4")
+genai.configure(api_key="")
 
 st.set_page_config(page_title="Live Portfolio Simulator", layout="wide", page_icon="🔥")
 
